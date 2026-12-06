@@ -1,0 +1,152 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "jsbaasi"
+    },
+    "description": {
+      "en-US": "Apps by jsbaasi, built and signed by GitHub Actions from their source repositories."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "26de4decd39e8af4cb910aa5e096c1c39037432c89db4b92ac47d224cc0fcaf9",
+        "size": 708
+      }
+    },
+    "address": "https://stormblessed.fr/fdroid/repo",
+    "timestamp": 1796571204000,
+    "categories": {
+      "Reading": {
+        "name": {
+          "en-US": "Reading"
+        }
+      }
+    }
+  },
+  "packages": {
+    "fr.stormblessed.reader": {
+      "metadata": {
+        "added": 1796171403000,
+        "categories": [
+          "Reading"
+        ],
+        "lastUpdated": 1796571204000,
+        "authorName": "jsbaasi",
+        "name": {
+          "en-US": "Stormreader"
+        },
+        "summary": {
+          "en-US": "EPUB reader that syncs progress and notes over WebDAV"
+        },
+        "description": {
+          "en-US": "A quiet, fast EPUB reader.\n\n* Tap the edges to turn pages, the middle for the menu.\n* Drag the left edge for brightness, down past the screen's minimum.\n* Notes at any position.\n* Progress and notes sync through a WebDAV folder you own, one plain JSON file per book. Each device keeps its own position, and the app offers to jump to whichever device is furthest ahead."
+        },
+        "preferredSigner": "86800c32902dc096e48bf9ee2afc71ee67b3620a9ab31eaacd326d35845839be"
+      },
+      "versions": {
+        "e15ca9db4a97b41914ba700c81eeccb5f451d969f7f3026dcf07f96b1235c7a8": {
+          "added": 1796571204000,
+          "file": {
+            "name": "/fr.stormblessed.reader_36.apk",
+            "sha256": "e15ca9db4a97b41914ba700c81eeccb5f451d969f7f3026dcf07f96b1235c7a8",
+            "size": 55540088
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "1.0.36",
+            "versionCode": 36,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "86800c32902dc096e48bf9ee2afc71ee67b3620a9ab31eaacd326d35845839be"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "fr.stormblessed.reader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "5ff6c277110eeddee5b64a035497ac0ebb354d97b5b49e99d285db85daa2e81c": {
+          "added": 1796570604000,
+          "file": {
+            "name": "/fr.stormblessed.reader_35.apk",
+            "sha256": "5ff6c277110eeddee5b64a035497ac0ebb354d97b5b49e99d285db85daa2e81c",
+            "size": 55540088
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "1.0.35",
+            "versionCode": 35,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "86800c32902dc096e48bf9ee2afc71ee67b3620a9ab31eaacd326d35845839be"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "fr.stormblessed.reader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "1e2523eeaeca75c0808c8ad326c0efcf19699887024b88b6d089a596ac52e42e": {
+          "added": 1796171403000,
+          "file": {
+            "name": "/fr.stormblessed.reader_33.apk",
+            "sha256": "1e2523eeaeca75c0808c8ad326c0efcf19699887024b88b6d089a596ac52e42e",
+            "size": 55540088
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "1.0.33",
+            "versionCode": 33,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "86800c32902dc096e48bf9ee2afc71ee67b3620a9ab31eaacd326d35845839be"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "fr.stormblessed.reader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
